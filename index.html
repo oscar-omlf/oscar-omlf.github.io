@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oscar Miró López-Feliu · AI Research</title>
+  <meta name="description" content="Oscar Miró López-Feliu, MSc AI student interested in reinforcement learning, language models, and generative modelling.">
+  <meta name="theme-color" content="#f7f9f6">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Oscar Miró López-Feliu · AI Research">
+  <meta property="og:description" content="Selected research in reinforcement learning and language models.">
+  <meta property="og:url" content="https://oscar-omlf.github.io/">
+  <link rel="canonical" href="https://oscar-omlf.github.io/">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png?v=0b64de901cc0">
+  <link rel="stylesheet" href="styles.css?v=f35a6ad2599a">
+  <script src="contact.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="shell site-header">
+    <a class="wordmark" href="#top">Oscar Miró López-Feliu</a>
+    <nav aria-label="Main navigation">
+      <a href="#experience">Work</a>
+      <a href="#research">Research</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#projects">Projects</a>
+      <a href="#timeline">Timeline</a>
+    </nav>
+  </header>
+
+  <main class="shell" id="main" tabindex="-1">
+    <section class="home-intro" aria-labelledby="name">
+      <h1 id="name">Oscar Miró <span>López-Feliu</span></h1>
+      <div class="bio">
+        <p>I’m doing an MSc in Artificial Intelligence at the University of Amsterdam. I’m interested in language models, reinforcement learning, and generative modelling. I presented first-author work at NeurIPS 2026 AI4GOOD and EWRL 2026, and I co-first-authored a TMLR paper selected for the NeurIPS 2026 MLRC track. I’ve collaborated with AMLab and IRLab at UvA and with the Barcelona Supercomputing Center.</p>
+        <p>At <strong>Amazon</strong>, I worked on ML as a Software Development Engineer Intern. I redesigned and rebuilt an underperforming pipeline, rewriting much of its code and integrating models I fine-tuned for the task. I’m now an AI Research Intern at <strong>Prosus</strong>, where I work on reinforcement learning, post-training, evaluation, and benchmarks for language models.</p>
+        <p>I’m a member of Safe AI Netherlands and help organise events with its Amsterdam chapter. I joined because I believe AI researchers should take an active interest in the impact of the systems they build.</p>
+        <p>I got into generative modelling through Floor Eijkelboom’s lectures. Since then, I’ve been following the literature on diffusion and flow matching for language models and using small projects to test ideas from the papers I read. I’m now working towards publishing research in this area.</p>
+      </div>
+      <ul class="profile-links" aria-label="Profiles and email">
+        <li><a href="#contact">Email</a></li>
+        <li><a href="https://scholar.google.com/citations?user=BCsofZUAAAAJ&amp;hl=en">Google Scholar</a></li>
+        <li><a href="https://github.com/oscar-omlf">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/oscar-omlf/">LinkedIn</a></li>
+      </ul>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <h2 class="section-title" id="experience-title">Industry experience</h2>
+      <div class="experience-grid">
+        <article class="experience-card" aria-labelledby="prosus-title">
+          <div class="experience-heading">
+            <h3 id="prosus-title">Prosus</h3>
+            <p class="meta"><time datetime="2026-12">Dec 2026</time>–present</p>
+          </div>
+          <p class="role">AI Research Intern</p>
+          <p>I work on reinforcement learning, post-training, evaluation, and benchmarks for language models.</p>
+        </article>
+        <article class="experience-card" aria-labelledby="amazon-title">
+          <div class="experience-heading">
+            <h3 id="amazon-title">Amazon</h3>
+            <p class="meta"><time datetime="2026-07">Jul</time>–<time datetime="2026-10">Oct 2026</time></p>
+          </div>
+          <p class="role">Software Development Engineer Intern (ML)</p>
+          <p>I rebuilt an existing ML pipeline, rewrote much of its code, and integrated models I fine-tuned for the new system.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="research" aria-labelledby="research-title">
+      <h2 class="section-title" id="research-title">Selected research</h2>
+      <ul class="research-list">
+        <li>
+          <article class="research-item" aria-labelledby="replay-title">
+            <div>
+              <p class="venue"><a href="https://ewrl-org.github.io/ewrl-2026/papers.html?filter=authors&amp;search=Herke+van+Hoof">EWRL 2026 poster</a> · First author</p>
+              <h3 id="replay-title">Correcting Within-Group Self-Selection Bias in Prioritized Replay</h3>
+              <p>I formalized how prioritized replay can oversample rare outcomes and designed and tested three corrections that preserve which state–action pairs get priority.</p>
+              <p class="meta research-context">AMLab · <time datetime="2025-09">Sep 2025</time>–<time datetime="2026-05">May 2026</time> · Supervised by <a href="https://amlab.science.uva.nl/people/HerkeVanHoof/">Herke van Hoof</a></p>
+            </div>
+            <div class="research-links">
+              <a href="https://arxiv.org/abs/2609.25297" aria-label="Paper on prioritized replay">Paper</a>
+              <a href="https://github.com/oscar-omlf/sibling-aware-replay" aria-label="Code for prioritized replay">Code</a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="research-item" aria-labelledby="facter-title">
+            <div>
+              <p class="venue">TMLR 2026 · <a href="https://blog.neurips.cc/2026/11/04/mlrc-2026-announcing-the-accepted-papers/">NeurIPS 2026 MLRC</a> · Co-first author</p>
+              <h3 id="facter-title">Reproducing FACTER: Fairness via Conformal Thresholding and Prompt Repair</h3>
+              <p>I co-developed an open-source reproduction and helped test whether iterative prompt repair improved recommendation fairness over a simpler fixed prompt.</p>
+            </div>
+            <div class="research-links">
+              <a href="https://arxiv.org/abs/2606.28620" aria-label="FACTER paper">Paper</a>
+              <a href="https://github.com/oscar-omlf/facter-repr" aria-label="FACTER reproduction code">Code</a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="research-item" aria-labelledby="circuits-title">
+            <div>
+              <p class="venue">NeurIPS 2026 AI4GOOD · First author</p>
+              <h3 id="circuits-title">From Trait Vectors to Circuits: Tracing Refusal and Sycophancy Through Language Models</h3>
+              <p>I developed a two-stage tracing method to test how circuits in language models produce and use internal signals associated with refusal and sycophancy.</p>
+            </div>
+            <div class="research-links">
+              <a href="https://arxiv.org/abs/2609.22224" aria-label="Paper on trait vectors and circuits">Paper</a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="research-item" aria-labelledby="planning-title">
+            <div>
+              <p class="venue">Preprint 2026 · Second author</p>
+              <h3 id="planning-title">Testing the Planning Claims of LLM-Based Agents against Formal Semantics</h3>
+              <p>I designed offline evaluations and built formal validators to check whether plans produced by language-model agents actually solved the tasks.</p>
+              <p class="meta research-context">Collaboration with the Barcelona Supercomputing Center, started <time datetime="2025-12">Dec 2025</time></p>
+            </div>
+            <div class="research-links">
+              <a href="https://arxiv.org/abs/2610.22469" aria-label="Paper on evaluating LLM planning agents">Paper</a>
+              <a href="https://github.com/oscar-omlf/agentic-planning-eval" aria-label="Code for evaluating LLM planning agents">Code</a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="research-item" aria-labelledby="thesis-title">
+            <div>
+              <p class="venue">BSc thesis · <time datetime="2025-02">Feb</time>–<time datetime="2025-07">Jul 2025</time></p>
+              <h3 id="thesis-title">Lyapunov Dual-Policy Control</h3>
+              <p>I designed a controller that blends a provably stable local controller with a learned policy, then tested it on a nonlinear pendulum.</p>
+              <p class="meta research-context">Supervised by <a href="https://dccartagena.github.io/index.html">Juan Diego Cardenas Cartagena</a></p>
+            </div>
+            <div class="research-links">
+              <a href="https://fse.studenttheses.ub.rug.nl/36807/" aria-label="Lyapunov Dual-Policy Control thesis">Thesis</a>
+              <a href="https://github.com/oscar-omlf/lyapunov-dual-policy" aria-label="Code for Lyapunov Dual-Policy Control">Code</a>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <div class="section academic-grid">
+      <div class="academic-background">
+        <section id="teaching" aria-labelledby="teaching-title">
+          <h2 class="section-title" id="teaching-title">Teaching assistantships &amp; mentoring</h2>
+          <div class="details">
+            <article class="detail" aria-labelledby="uva-teaching">
+              <h3 id="uva-teaching">University of Amsterdam</h3>
+              <dl class="course-list">
+                <div>
+                  <dt id="natural-language-processing-1">Natural Language Processing 1 <span class="meta">· MSc</span></dt>
+                  <dd><time datetime="2026-10">Oct 2026</time>–<time datetime="2027-01">Jan 2027</time></dd>
+                </div>
+                <div>
+                  <dt id="autonomous-mobile-robotics">Autonomous Mobile Robotics</dt>
+                  <dd><time datetime="2026-02">Feb</time>–<time datetime="2026-04">Apr 2026</time></dd>
+                </div>
+              </dl>
+            </article>
+            <article class="detail" aria-labelledby="rug-teaching">
+              <h3 id="rug-teaching">University of Groningen</h3>
+              <dl class="course-list">
+                <div>
+                  <dt id="robotics-practical"><a href="https://ocasys.rug.nl/2024-2025/catalog/course/WBAI066-05">Robotics Practical</a></dt>
+                  <dd><time datetime="2025-04">Apr</time>–<time datetime="2025-06">Jun 2025</time></dd>
+                </div>
+                <div>
+                  <dt id="basic-scientific-skills"><a href="https://ocasys.rug.nl/2023-2024/catalog/course/WBAI010-05">Basic Scientific Skills</a></dt>
+                  <dd><time datetime="2023-11">Nov 2023</time>–<time datetime="2024-02">Feb 2024</time></dd>
+                </div>
+                <div>
+                  <dt id="introduction-to-ai"><a href="https://ocasys.rug.nl/2023-2024/catalog/course/WBAI004-05">Introduction to Artificial Intelligence</a></dt>
+                  <dd><time datetime="2023-09">Sep</time>–<time datetime="2023-11">Nov 2023</time></dd>
+                </div>
+                <div>
+                  <dt id="mentoring">First-year mentoring</dt>
+                  <dd><time datetime="2023-09">Sep 2023</time>–<time datetime="2024-02">Feb 2024</time></dd>
+                </div>
+              </dl>
+            </article>
+          </div>
+        </section>
+
+        <section id="education" aria-labelledby="education-title">
+          <h2 class="section-title" id="education-title">Education</h2>
+          <dl class="details education-list">
+            <div id="msc-education">
+              <dt>MSc, Artificial Intelligence</dt>
+              <dd>University of Amsterdam</dd>
+              <dd><time datetime="2025-09">Sep 2025</time>–present</dd>
+            </div>
+            <div id="bsc-education">
+              <dt>BSc, Artificial Intelligence · <i>cum laude</i></dt>
+              <dd>University of Groningen</dd>
+              <dd><time datetime="2022-09">Sep 2022</time>–<time datetime="2025-07">Jul 2025</time></dd>
+            </div>
+          </dl>
+        </section>
+      </div>
+
+      <section class="study-abroad" id="study-abroad" aria-labelledby="study-abroad-title">
+        <h2 class="section-title" id="study-abroad-title">Study abroad</h2>
+        <div class="details">
+          <article class="detail" aria-labelledby="forestry-title">
+            <p class="venue">ENLIGHT · <time datetime="2025-01">Jan</time>–<time datetime="2025-03">Mar 2025</time></p>
+            <h3 id="forestry-title">Deep Learning in Forestry</h3>
+            <p class="detail-copy">An online course run by the Universities of Göttingen, Bordeaux, and Groningen, with a short in-person exchange in Bordeaux. Under the supervision of <a href="https://research.rug.nl/en/persons/matias-valdenegro-toro/">Matias Valdenegro Toro</a>, I trained models to classify tree species from Sentinel-2 satellite imagery.</p>
+            <a class="detail-link" href="https://www.enlight-eu.org/students/courses/1190-deep-learning-in-forestry-2025">Course</a>
+          </article>
+          <article class="detail" aria-labelledby="birmingham-title">
+            <p class="venue"><time datetime="2024-09">Sep</time>–<time datetime="2024-12">Dec 2024</time></p>
+            <h3 id="birmingham-title">University of Birmingham</h3>
+            <p class="detail-copy">Exchange semester during my BSc in Artificial Intelligence.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <h2 class="section-title" id="projects-title">Projects &amp; community</h2>
+      <div class="projects-grid">
+        <div class="details">
+          <article class="detail" aria-labelledby="sain-title">
+            <p class="venue">Member</p>
+            <h3 id="sain-title">Safe AI Netherlands</h3>
+            <p class="detail-copy">I help organize AI safety events with the <a href="https://safeainetherlands.org/chapters/amsterdam">Amsterdam chapter</a>.</p>
+          </article>
+          <article class="detail" aria-labelledby="makercie-title">
+            <p class="venue">Navigation team</p>
+            <h3 id="makercie-title">Makercie / GEARs</h3>
+            <p class="detail-copy">I built ROS software for rover navigation, including marker-based pose estimation, mapping, range sensing, and path planning.</p>
+            <a class="detail-link" href="https://roverchallenge.eu/team/makercie-2023/">Makercie team profile</a>
+          </article>
+        </div>
+        <aside class="awards detail" aria-labelledby="awards-title">
+          <h3 id="awards-title">Awards</h3>
+          <dl>
+            <div>
+              <dt id="award-belsimpel"><a href="https://github.com/belsimpel/hackathon2024">Belsimpel Hackathon</a></dt>
+              <dd>First place · <time datetime="2024-02-17">Feb 2024</time></dd>
+              <dd>Built a REST API for managing products and devices.</dd>
+            </div>
+            <div>
+              <dt id="award-rover"><a href="https://roverchallenge.eu/erc2023-general-scoring/">European Rover Challenge</a></dt>
+              <dd>First place, remote division · <time datetime="2023-09-17">Sep 2023</time></dd>
+              <dd>Makercie also won Best Remote Presentation.</dd>
+            </div>
+            <div>
+              <dt id="award-5g"><a href="https://www.hanze.nl/en/research/centres/centre-of-expertise-entrepreneurship/stories/5g-student-battle">5G Student Battle</a></dt>
+              <dd>First place · <time datetime="2022-11-27">Nov 2022</time></dd>
+            </div>
+            <div>
+              <dt>NL Scholarship</dt>
+              <dd>Recipient</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="section-title" id="timeline-title">Timeline</h2>
+      <ol class="timeline" aria-label="Milestones, most recent year first">
+        <li class="timeline-year">
+          <h3><time datetime="2026">2026</time></h3>
+          <ul class="timeline-events">
+            <li><time datetime="2026-12">Dec</time><a href="#prosus-title">Started AI research internship at Prosus</a></li>
+            <li><time datetime="2026-11">Nov</time><a href="#facter-title">FACTER selected for NeurIPS MLRC</a></li>
+            <li><time datetime="2026-10">Oct</time><a href="#replay-title">Presented a prioritized replay poster at EWRL</a></li>
+            <li><time datetime="2026-10">Oct</time><a href="#circuits-title">AI4GOOD acceptance announced for the trait-vectors paper</a></li>
+            <li><time datetime="2026-10">Oct</time><a href="#natural-language-processing-1">Started as a TA for Natural Language Processing 1</a></li>
+            <li><time datetime="2026-07">Jul</time><a href="#amazon-title">Started ML internship at Amazon</a></li>
+            <li><time datetime="2026-06">Jun</time><a href="#facter-title">FACTER reproduction published in TMLR</a></li>
+            <li><time datetime="2026-02">Feb</time><a href="#autonomous-mobile-robotics">TA for Autonomous Mobile Robotics</a></li>
+          </ul>
+        </li>
+        <li class="timeline-year">
+          <h3><time datetime="2025">2025</time></h3>
+          <ul class="timeline-events">
+            <li><time datetime="2025-12">Dec</time><a href="#planning-title">Started LLM planning collaboration with BSC</a></li>
+            <li><time datetime="2025-09">Sep</time><a href="#msc-education">Started MSc in AI at UvA</a></li>
+            <li><time datetime="2025-09">Sep</time><a href="#replay-title">Began prioritized replay research with Herke van Hoof</a></li>
+            <li><time datetime="2025-07">Jul</time><a href="#bsc-education">Finished BSc at Groningen, <i>cum laude</i></a></li>
+            <li><time datetime="2025-04">Apr</time><a href="#robotics-practical">TA for Robotics Practical</a></li>
+            <li><time datetime="2025-02">Feb</time><a href="#thesis-title">Started BSc thesis on safe reinforcement learning</a></li>
+            <li><time datetime="2025-01">Jan</time><a href="#forestry-title">Started the ENLIGHT forestry course</a></li>
+          </ul>
+        </li>
+        <li class="timeline-year">
+          <h3><time datetime="2024">2024</time></h3>
+          <ul class="timeline-events">
+            <li><time datetime="2024-09">Sep</time><a href="#birmingham-title">Started exchange semester at Birmingham</a></li>
+            <li><time datetime="2024-02-17">Feb</time><a href="#award-belsimpel">Won the Belsimpel Hackathon</a></li>
+          </ul>
+        </li>
+        <li class="timeline-year">
+          <h3><time datetime="2023">2023</time></h3>
+          <ul class="timeline-events">
+            <li><time datetime="2023-11">Nov</time><a href="#basic-scientific-skills">TA for Basic Scientific Skills</a></li>
+            <li><time datetime="2023-09-17">Sep</time><a href="#award-rover">Makercie won the European Rover Challenge remote division</a></li>
+            <li><time datetime="2023-09">Sep</time><a href="#introduction-to-ai">TA for Introduction to Artificial Intelligence</a></li>
+            <li><time datetime="2023-09">Sep</time><a href="#mentoring">Began mentoring first-year students at Groningen</a></li>
+          </ul>
+        </li>
+        <li class="timeline-year">
+          <h3><time datetime="2022">2022</time></h3>
+          <ul class="timeline-events">
+            <li><time datetime="2022-11-27">Nov</time><a href="#award-5g">Won the 5G Student Battle</a></li>
+            <li><time datetime="2022-09">Sep</time><a href="#bsc-education">Started BSc in AI at Groningen</a></li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div>
+        <h2 class="section-title" id="contact-title">Get in touch</h2>
+        <a class="contact-address" id="contact-address" href="mailto:oscarmiro26@gmail.com">oscarmiro26@gmail.com</a>
+      </div>
+      <div>
+        <button class="contact-copy" id="copy-email" type="button" hidden>Copy email</button>
+        <p class="contact-status" id="contact-status" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell site-footer">
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>
